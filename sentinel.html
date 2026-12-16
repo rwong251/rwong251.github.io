@@ -9,6 +9,59 @@
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
     <link href="style.css?v=20261126-footer1" rel="stylesheet"/>
+    <style>
+      /* Scoped white-paper presentation; existing site styles remain unchanged. */
+      #sentinel-white-paper .white-paper-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 230px);
+        align-items: center;
+        gap: clamp(24px, 4vw, 48px);
+      }
+      #sentinel-white-paper .white-paper-cover {
+        display: block;
+        width: 100%;
+        max-width: 230px;
+        margin: 0 auto;
+      }
+      #sentinel-white-paper .white-paper-cover img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid #d8e1eb;
+        border-radius: 6px;
+        box-shadow: 0 12px 28px rgba(22, 55, 102, 0.12);
+      }
+      #sentinel-white-paper .white-paper-meta {
+        font-size: 0.88rem;
+        line-height: 1.6;
+        color: #526371;
+        margin: 0.8rem 0;
+      }
+      #sentinel-white-paper .white-paper-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 1.3rem;
+      }
+      #sentinel-white-paper .white-paper-actions a:focus-visible,
+      #sentinel-white-paper .white-paper-cover:focus-visible,
+      .sentinel-paper-jump:focus-visible {
+        outline: 3px solid #198F8A;
+        outline-offset: 4px;
+      }
+      .sentinel-paper-jump {
+        display: inline-block;
+        margin-top: 14px;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      #sentinel-white-paper { scroll-margin-top: 100px; }
+      @media (max-width: 680px) {
+        #sentinel-white-paper .white-paper-grid { grid-template-columns: 1fr; }
+        #sentinel-white-paper .white-paper-cover { max-width: 190px; }
+      }
+    </style>
   </head>
   <body>
     <div class="site-header-wrap">
@@ -79,6 +132,7 @@
             <div class="hero-actions">
               <a class="btn" href="#sentinel-value">See How Sentinel Works</a><a class="btn-outline" href="contact.html">Discuss Your Risk Use Case</a>
             </div>
+            <a class="sentinel-paper-jump" href="#sentinel-white-paper">Read our white paper on quantitative corporate risk management <span aria-hidden="true">→</span></a>
           </div>
           <div class="product-hero-visual">
             <div class="glass-card">
@@ -138,6 +192,32 @@
               Answer: Which mitigation gives us the best risk reduction for the resources committed?
             </div>
           </article>
+        </div>
+      </section>
+      <section class="panel section" id="sentinel-white-paper" aria-labelledby="sentinel-paper-title">
+        <div class="white-paper-grid">
+          <div>
+            <p class="eyebrow-section">Consilium.ai white paper series</p>
+            <h2 class="h2 medium" id="sentinel-paper-title">The Case for Quantitative Corporate Risk Management</h2>
+            <p class="section-copy">
+              <strong>Why corporations need forward-looking risk intelligence in an era of geopolitical fragmentation, artificial intelligence and evolving uncertainty.</strong>
+            </p>
+            <p class="white-paper-meta">Richard Wong, Ph.D. · Founder and CEO, Consilium.ai<br/>December 2026 · 52 pages · PDF</p>
+            <p class="section-copy">
+              Why should corporations rely on reactive, heuristic and ad hoc risk analysis to support consequential strategic decisions? This white paper examines the longstanding gap in corporate risk measurement, the limitations of point forecasts and selected scenarios, and the imperative for a systematic, forward-looking analytical framework.
+            </p>
+            <p class="section-copy">
+              It explores higher-order causal shocks, event feedback, risk remediation, strategic investment evaluation and the economic trade-off between deploying capital for current growth and protecting against uncertain future losses. It explains the intellectual and economic foundations of Sentinel.
+            </p>
+            <div class="white-paper-actions">
+              <a class="btn" href="assets/Sentinel_White_Paper.pdf" target="_blank" rel="noopener noreferrer">Read White Paper (PDF) <span aria-hidden="true">↗</span></a>
+              <a class="btn-outline" href="assets/Sentinel_White_Paper.pdf" download="Sentinel_White_Paper.pdf">Download PDF</a>
+            </div>
+            <p class="white-paper-meta">© 2026 Consilium.ai. All rights reserved. See the publication for permitted use and intellectual property terms.</p>
+          </div>
+          <a class="white-paper-cover" href="assets/Sentinel_White_Paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open The Case for Quantitative Corporate Risk Management PDF in a new tab">
+            <img src="assets/sentinel-white-paper-cover.png" alt="Cover of The Case for Quantitative Corporate Risk Management by Richard Wong, Ph.D." width="425" height="550" loading="lazy" decoding="async"/>
+          </a>
         </div>
       </section>
       <section class="panel section">
